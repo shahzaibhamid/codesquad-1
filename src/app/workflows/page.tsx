@@ -13,13 +13,14 @@ import {
   Megaphone, 
   Users, 
   RefreshCw,
+  HeartPulse,
   CheckCircle2,
   Clock,
   ArrowRight,
   Search
 } from "lucide-react";
 
-const categories = ["All", "Sales", "Support", "Operations", "Reporting", "Marketing", "Finance", "HR"];
+const categories = ["All", "Sales", "Support", "Operations", "Reporting", "Marketing", "Finance", "HR", "Healthcare"];
 
 const workflows = [
   {
@@ -165,6 +166,78 @@ const workflows = [
     setup: "2–4 weeks",
     saves: "6–10 hours/week",
     featured: false
+  },
+  {
+    id: 9,
+    category: "Healthcare",
+    icon: HeartPulse,
+    iconColor: "text-rose-600",
+    bgClass: "agent-card-coral",
+    title: "Patient Intake & Appointment Automation",
+    description: "Reduce admin workload by automating intake, scheduling, and patient reminders.",
+    includes: [
+      "Intake forms to record creation (EMR, CRM, or Sheets)",
+      "Appointment scheduling coordination",
+      "Automated reminders and no-show reduction messages",
+      "Internal routing to the right department"
+    ],
+    setup: "2–4 weeks",
+    saves: "8–14 hours/week",
+    featured: false
+  },
+  {
+    id: 10,
+    category: "Healthcare",
+    icon: HeartPulse,
+    iconColor: "text-rose-600",
+    bgClass: "agent-card-amber",
+    title: "Healthcare Billing & Claims Follow-up System",
+    description: "Track billing stages, follow up on pending claims, and keep revenue workflows moving.",
+    includes: [
+      "Billing status tracking dashboard",
+      "Automated follow-ups for pending items",
+      "Denial and exception alerts to Slack or email",
+      "Weekly collections summary reporting"
+    ],
+    setup: "3–5 weeks",
+    saves: "6–12 hours/week",
+    featured: false
+  },
+  {
+    id: 11,
+    category: "Reporting",
+    icon: BarChart3,
+    iconColor: "text-blue-600",
+    bgClass: "agent-card-blue",
+    title: "Pipeline & Forecast Reporting Automation",
+    description: "Automatically generate pipeline health, forecast summaries, and stage movement reporting.",
+    includes: [
+      "Forecast dashboards",
+      "Weekly pipeline email",
+      "Stage change alerts",
+      "Deal risk notes"
+    ],
+    setup: "2–3 weeks",
+    saves: "4–8 hours/week",
+    featured: false
+  },
+  {
+    id: 12,
+    category: "Sales",
+    icon: TrendingUp,
+    iconColor: "text-purple-600",
+    bgClass: "agent-card-green",
+    title: "Proposal & Follow-up Automation",
+    description: "Automate proposal sending, reminders, follow-ups, and status tracking.",
+    includes: [
+      "Proposal dispatch",
+      "Reminder sequences",
+      "View and open tracking",
+      "CRM status updates"
+    ],
+    setup: "2–3 weeks",
+    saves: "5–10 hours/week",
+    featured: false
   }
 ];
 
@@ -175,7 +248,7 @@ export default function WorkflowsPage() {
     ? workflows 
     : workflows.filter(w => w.category === selectedCategory);
 
-  const featuredWorkflows = workflows.filter(w => w.featured);
+  const featuredWorkflows = filteredWorkflows.filter(w => w.featured);
 
   return (
     <div className="min-h-screen bg-background overflow-x-hidden">

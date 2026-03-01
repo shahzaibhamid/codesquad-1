@@ -12,10 +12,10 @@ const footerLinks = {
     { label: "YouTube tutorials", href: "https://www.youtube.com/@codesquad" },
     { label: "LinkedIn insights", href: "https://www.linkedin.com/in/shahzaibhamid/" },
   ],
-  "Terms & policies": [
-    { label: "Terms of service", href: "/terms-of-service" },
-    { label: "Privacy policy", href: "/privacy-policy" },
-    { label: "Refund policy", href: "/refund-policy" },
+  "Terms and Policies": [
+    { label: "Terms of service", href: "/terms-and-conditions" },
+    { label: "Privacy policy", href: "/privacy" },
+    { label: "Refund policy", href: "/refund" },
   ],
 };
 
@@ -48,11 +48,6 @@ const Footer = () => {
             <p className="text-xs text-gray-500 mb-2">
               © CodeSquad Inc. 2026
             </p>
-            <div className="flex gap-3 flex-wrap">
-              <a href="#" className="text-xs text-gray-500 hover:text-gray-700 transition-colors">Legal</a>
-              <a href="#" className="text-xs text-gray-500 hover:text-gray-700 transition-colors">Privacy</a>
-              <a href="#" className="text-xs text-gray-500 hover:text-gray-700 transition-colors">SOC 2</a>
-            </div>
           </div>
 
           {Object.entries(footerLinks).map(([category, links]) => (
