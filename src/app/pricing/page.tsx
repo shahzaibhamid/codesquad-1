@@ -11,23 +11,28 @@ const tiers = [
     highlight: false,
     features: [
       "Single workflow automation",
-      "Core integrations (CRM, email, Slack, Sheets)",
-      "Human-in-the-loop approvals",
-      "Monitoring and error handling",
+      "No Any Plateform Fee",
+      "No Api Costing",
+      "No Maintainance Headache",
+      "CRM Integrated",
+      "Monitoring and error handling Included",
     ],
   },
   {
     name: "Growth Workflows",
-    price: "$750",
-    cadence: "per month / workflow",
+    price: "1200$",
+    cadence: "per month / 5 workflows",
     label: "Most popular for teams",
     bgClass: "agent-card-blue",
     highlight: true,
     features: [
-      "Multi-step workflows with branching logic",
-      "Advanced integrations and webhooks",
-      "Priority optimization and tuning",
-      "Monthly performance review",
+      "Multi-step Workflows",
+      "5 Workflows Automation",
+      "No Any Plateform Fee",
+      "No Api Costing",
+      "No Maintainance Headache",
+      "CRM integrated",
+      "Monitoring and Error Handling Included",
     ],
   },
   {
@@ -92,7 +97,7 @@ export default function PricingPage() {
                 Pricing
               </p>
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.1] text-foreground mb-3">
-                Flexible pricing pay per <span className="text-primary">workflow</span>
+                Flexible Pricing Pay Per <span className="text-primary">Workflow</span>
               </h1>
               <p className="text-sm md:text-base text-muted-foreground max-w-2xl mx-auto">
                 Our pricing adapts to your workflow complexity, integrations, data volume, and approval
