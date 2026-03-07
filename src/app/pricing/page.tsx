@@ -4,40 +4,40 @@ import Footer from "@/components/Footer";
 const tiers = [
   {
     name: "Starter Workflow",
-    price: "$300",
+    priceLabel: "Starting from $300",
     cadence: "per month / workflow",
     label: "Best for 1–2 workflows",
     bgClass: "agent-card-teal",
     highlight: false,
     features: [
       "Single workflow automation",
-      "No Any Plateform Fee",
-      "No Api Costing",
-      "No Maintainance Headache",
+      "No Any Platform Fee",
+      "No API Costing",
+      "No Maintenance Headache",
       "CRM Integrated",
-      "Monitoring and error handling Included",
+      "Monitoring and error handling included",
     ],
   },
   {
     name: "Growth Workflows",
-    price: "1200$",
-    cadence: "per month / 5 workflows",
+    priceLabel: "Based on scope",
+    cadence: "multiple workflows",
     label: "Most popular for teams",
     bgClass: "agent-card-blue",
     highlight: true,
     features: [
-      "Multi-step Workflows",
-      "5 Workflows Automation",
-      "No Any Plateform Fee",
-      "No Api Costing",
-      "No Maintainance Headache",
+      "Multi-step workflows",
+      "Multiple workflow automation",
+      "No Any Platform Fee",
+      "No API Costing",
+      "No Maintenance Headache",
       "CRM integrated",
-      "Monitoring and Error Handling Included",
+      "Monitoring and error handling included",
     ],
   },
   {
     name: "Enterprise Systems",
-    price: "Custom",
+    priceLabel: "Custom quote",
     cadence: "tailored scope",
     label: "Complex departments",
     bgClass: "agent-card-coral",
@@ -69,9 +69,9 @@ const pricingDrivers = [
 
 const faqs = [
   {
-    question: "Is the price fixed at $300 per workflow?",
+    question: "What does “starting from $300” mean?",
     answer:
-      "No. $300 per month is a starting point. Final pricing depends on complexity, integrations, required safeguards, and customization.",
+      "We don’t publish fixed prices. $300 per month per workflow is our starting point. Your final quote depends on complexity, integrations, safeguards, and customization—we’ll give you a clear price after we understand your needs.",
   },
   {
     question: "What counts as a workflow?",
@@ -101,9 +101,12 @@ export default function PricingPage() {
               </h1>
               <p className="text-sm md:text-base text-muted-foreground max-w-2xl mx-auto">
                 Our pricing adapts to your workflow complexity, integrations, data volume, and approval
-                requirements. Start small, scale with confidence.
+                requirements. We don’t list fixed tiers—we quote based on your needs. Start small, scale with confidence.
               </p>
-              <div className="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <p className="text-base font-semibold text-foreground mt-4">
+                Starting from <span className="text-primary">$300</span> per month per workflow
+              </p>
+              <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
                 <a
                   href="https://calendly.com/code_squad/30min"
                   target="_blank"
@@ -122,9 +125,6 @@ export default function PricingPage() {
                   Book a call
                 </a>
               </div>
-              <p className="text-xs text-muted-foreground mt-4">
-                Starting from <span className="font-semibold text-foreground">$300</span> per month per workflow
-              </p>
             </div>
           </div>
         </section>
@@ -143,7 +143,7 @@ export default function PricingPage() {
                 <p className="text-xs uppercase tracking-widest text-muted-foreground mb-2">
                   {tier.name}
                 </p>
-                <div className="text-3xl font-bold text-foreground">{tier.price}</div>
+                <div className="text-2xl font-bold text-foreground">{tier.priceLabel}</div>
                 <p className="text-xs text-muted-foreground mb-2">{tier.cadence}</p>
                 <p className="text-sm text-foreground font-medium mb-4">{tier.label}</p>
                 <ul className="space-y-2 text-sm text-muted-foreground mb-6">
