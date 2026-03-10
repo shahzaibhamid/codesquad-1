@@ -1,15 +1,13 @@
 const footerLinks = {
-  Product: [
-    { label: "AI Workflow Systems", href: "/workflows" },
-    { label: "AI Services", href: "/services" },
-    { label: "Integrations", href: "#integrations" },
-    { label: "Customer stories", href: "#templates" },
+  "Work With Me": [
+    { label: "Book an AI audit session", href: "https://calendly.com/code_squad/30min" },
+    { label: "Book a learning session", href: "https://calendly.com/code_squad/30min" },
+    { label: "Develop AI workflows", href: "/workflows" },
+    { label: "View portfolio", href: "/portfolio" },
   ],
-  Learn: [
-    { label: "Workflows for B2B services", href: "/workflows" },
-    { label: "Service capabilities", href: "/services" },
-    { label: "Client testimonials", href: "#templates" },
-    { label: "YouTube tutorials", href: "https://www.youtube.com/@codesquad" },
+  "Free Resources": [
+    { label: "Free AI readiness checklist", href: "#" },
+    { label: "YouTube tutorials", href: "https://www.youtube.com/@shahzaib_hamid" },
     { label: "LinkedIn insights", href: "https://www.linkedin.com/in/shahzaibhamid/" },
   ],
   "Terms and Policies": [

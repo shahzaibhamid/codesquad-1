@@ -106,7 +106,32 @@ const HeroSection = () => {
           >
             We design intelligent workflow systems across sales, marketing, operations, and finance.
           </motion.p>
-          
+
+          {/* Offer badges */}
+          <motion.div
+            className="mt-4 flex flex-wrap justify-center gap-3"
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.32, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <a
+              href="https://calendly.com/code_squad/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-semibold border border-primary/30 bg-primary/8 text-primary hover:bg-primary/15 hover:border-primary/50 transition-all duration-200 shadow-sm"
+            >
+              <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" /></svg>
+              AI Audit
+            </a>
+            <a
+              href="/workflows"
+              className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-semibold border border-primary/30 bg-primary/8 text-primary hover:bg-primary/15 hover:border-primary/50 transition-all duration-200 shadow-sm"
+            >
+              <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+              Workflow Development
+            </a>
+          </motion.div>
+
           {/* CTA Button */}
           <motion.div
             className="mt-6 flex justify-center"

@@ -44,13 +44,21 @@ const Navbar = () => {
             >
               Workflows
             </Link>
-            <Link 
-              href="/pricing" 
+            <Link
+              href="/pricing"
               className={`text-[13px] font-medium transition-colors duration-200 ${
                 pathname === "/pricing" ? "text-foreground" : "text-muted-foreground hover:text-foreground"
               }`}
             >
               Pricing
+            </Link>
+            <Link
+              href="/portfolio"
+              className={`text-[13px] font-medium transition-colors duration-200 ${
+                pathname.startsWith("/portfolio") ? "text-foreground" : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              Portfolio
             </Link>
           </div>
 
@@ -106,14 +114,23 @@ const Navbar = () => {
               >
                 Workflows
               </Link>
-              <Link 
-                href="/pricing" 
+              <Link
+                href="/pricing"
                 className={`block text-sm font-medium py-1 ${
                   pathname === "/pricing" ? "text-foreground" : "text-muted-foreground"
                 }`}
                 onClick={() => setMobileOpen(false)}
               >
                 Pricing
+              </Link>
+              <Link
+                href="/portfolio"
+                className={`block text-sm font-medium py-1 ${
+                  pathname.startsWith("/portfolio") ? "text-foreground" : "text-muted-foreground"
+                }`}
+                onClick={() => setMobileOpen(false)}
+              >
+                Portfolio
               </Link>
               <button
                 type="button"

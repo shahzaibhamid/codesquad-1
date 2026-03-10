@@ -64,10 +64,12 @@ const StepsSection = () => {
 
               <Link
                 href={`/portfolio/${industry.slug}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className={`mt-auto group/cta relative inline-flex items-center justify-center gap-1 overflow-hidden rounded-full bg-gradient-to-r ${theme.buttonTone} px-2 py-1.5 text-[11px] font-semibold text-white shadow-lg shadow-black/25 ring-1 ring-white/40 transition-all duration-300 hover:-translate-y-0.5`}
               >
                 <span className="relative z-10">
-                  {industry.buttonLabel}
+                  View whole case study →
                 </span>
                 <span className="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-r from-transparent via-white/35 to-transparent opacity-0 -translate-x-full transition-all duration-700 group-hover/cta:translate-x-full group-hover/cta:opacity-100" />
               </Link>
