@@ -8,6 +8,8 @@ import { usePathname } from "next/navigation";
 import Image from "next/image";
 import codesquadLogo from "../assets/codesquadlogo.png";
 
+const DISCOVERY_CALL_LINK = "https://calendly.com/code_squad/30min";
+
 const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const pathname = usePathname();
@@ -62,15 +64,21 @@ const Navbar = () => {
             </Link>
           </div>
 
-          {/* CTA Button - desktop */}
-          <div className="hidden md:block">
+          {/* CTA Buttons - desktop */}
+          <div className="hidden md:flex items-center gap-2">
+            <a
+              href="#checklist"
+              className="px-4 py-2 border border-border/60 text-foreground text-[13px] font-medium rounded-full hover:border-primary/50 hover:text-primary transition-all duration-200"
+            >
+              Get Free Checklist
+            </a>
             <button
               type="button"
-              onClick={() => window.open("https://calendly.com/code_squad/30min", "_blank")}
+              onClick={() => window.open(DISCOVERY_CALL_LINK, "_blank")}
               className="group relative px-4 py-2 bg-gradient-to-r from-primary to-primary/80 text-primary-foreground text-[13px] font-semibold rounded-full hover:shadow-lg hover:shadow-primary/30 transition-all duration-300 overflow-hidden"
             >
               <span className="relative z-10 flex items-center gap-1.5">
-                Create your customized agent
+                Book a Free Call
                 <svg className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>
@@ -132,17 +140,22 @@ const Navbar = () => {
               >
                 Portfolio
               </Link>
+              <a
+                href="#checklist"
+                className="block w-full mt-2 px-4 py-2 border border-border/60 text-foreground text-sm font-medium rounded-full text-center hover:border-primary/50 hover:text-primary transition-all duration-200"
+                onClick={() => setMobileOpen(false)}
+              >
+                Get Free Checklist
+              </a>
               <button
                 type="button"
-                onClick={() => window.open("https://calendly.com/code_squad/30min", "_blank")}
-                className="w-full mt-2 px-4 py-2 bg-gradient-to-r from-primary to-primary/80 text-primary-foreground text-sm font-semibold rounded-full hover:shadow-lg hover:shadow-primary/30 transition-all duration-300 flex items-center justify-center gap-1.5"
+                onClick={() => { window.open(DISCOVERY_CALL_LINK, "_blank"); setMobileOpen(false); }}
+                className="w-full px-4 py-2 bg-gradient-to-r from-primary to-primary/80 text-primary-foreground text-sm font-semibold rounded-full hover:shadow-lg hover:shadow-primary/30 transition-all duration-300 flex items-center justify-center gap-1.5"
               >
-                <span className="flex items-center justify-center gap-1.5">
-                  Create your customized agent
-                  <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                  </svg>
-                </span>
+                Book a Free Call
+                <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
               </button>
             </div>
           </motion.div>

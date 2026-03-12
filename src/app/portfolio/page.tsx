@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import OffersSection from "@/components/OffersSection";
 import { industryPortfolios, industryThemeBySlug } from "@/lib/industry-portfolios";
 
 export const metadata = {
@@ -20,7 +21,7 @@ export default function PortfolioPage() {
               Our Portfolio
             </h1>
             <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">
-              Real automation solutions we've built for businesses across industries.
+              Real automation solutions we&apos;ve built for businesses across 13 industries.
             </p>
           </div>
 
@@ -41,16 +42,20 @@ export default function PortfolioPage() {
                       {industry.industryName}
                     </div>
                   </div>
-                  <h3 className="text-lg font-semibold text-foreground mb-3">
+                  <h3 className="text-lg font-semibold text-foreground mb-1">
                     {industry.cardTitle}
                   </h3>
-                  <p className="text-sm text-muted-foreground mb-4 line-clamp-2">
-                    {industry.pageDescription}
+                  <p className="text-sm text-muted-foreground mb-4">
+                    {industry.cardOneLiner}
                   </p>
-                  <div className="mb-6 p-3 rounded-xl bg-white/70 backdrop-blur-sm border border-white/80">
-                    <p className="text-xs uppercase tracking-wide text-muted-foreground">Example Project</p>
-                    <p className="text-sm font-medium text-foreground mt-1">{industry.exampleProject}</p>
-                  </div>
+                  <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+                    {industry.cardMetrics.map((metric) => (
+                      <li key={metric} className="flex items-start gap-2">
+                        <span className={`mt-1.5 h-1.5 w-1.5 rounded-full shrink-0 ${theme.bulletTone}`} />
+                        <span>{metric}</span>
+                      </li>
+                    ))}
+                  </ul>
                   <Link
                     href={`/portfolio/${industry.slug}`}
                     target="_blank"
@@ -67,6 +72,7 @@ export default function PortfolioPage() {
         </div>
       </main>
 
+      <OffersSection discoveryBody="Seen something that resonates? Let's talk through your specific situation and map out the right approach." />
       <Footer />
     </div>
   );

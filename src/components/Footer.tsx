@@ -1,12 +1,12 @@
 const footerLinks = {
   "Work With Me": [
-    { label: "Book an AI audit session", href: "https://calendly.com/code_squad/30min" },
-    { label: "Book a learning session", href: "https://calendly.com/code_squad/30min" },
+    { label: "Book your free call", href: "https://calendly.com/code_squad/30min" },
+    { label: "Book an audit", href: "#" },
     { label: "Develop AI workflows", href: "/workflows" },
     { label: "View portfolio", href: "/portfolio" },
   ],
   "Free Resources": [
-    { label: "Free AI readiness checklist", href: "#" },
+    { label: "Free AI Readiness Checklist", href: "#" },
     { label: "YouTube tutorials", href: "https://www.youtube.com/@shahzaib_hamid" },
     { label: "LinkedIn insights", href: "https://www.linkedin.com/in/shahzaibhamid/" },
   ],
