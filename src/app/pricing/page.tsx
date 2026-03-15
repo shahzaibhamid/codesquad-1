@@ -207,7 +207,7 @@ export default function PricingPage() {
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <a
-                href="#checklist"
+                href="https://codesquad-form.vercel.app/"
                 className="inline-flex items-center justify-center px-6 py-2.5 rounded-full text-sm font-semibold border border-border/60 bg-background/80 text-foreground hover:border-primary/50 transition-all"
               >
                 Get the Free Checklist

@@ -177,7 +177,7 @@ const HeroSection = () => {
                 Book a Free Discovery Call →
               </a>
               <a
-                href="#checklist"
+                href="https://codesquad-form.vercel.app/"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold border border-border/60 bg-background/80 text-foreground hover:border-primary/50 hover:-translate-y-0.5 transition-all duration-200"
               >
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" /></svg>

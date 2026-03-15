@@ -67,7 +67,7 @@ const Navbar = () => {
           {/* CTA Buttons - desktop */}
           <div className="hidden md:flex items-center gap-2">
             <a
-              href="#checklist"
+              href="https://codesquad-form.vercel.app/"
               className="px-4 py-2 border border-border/60 text-foreground text-[13px] font-medium rounded-full hover:border-primary/50 hover:text-primary transition-all duration-200"
             >
               Get Free Checklist
@@ -141,7 +141,7 @@ const Navbar = () => {
                 Portfolio
               </Link>
               <a
-                href="#checklist"
+                href="https://codesquad-form.vercel.app/"
                 className="block w-full mt-2 px-4 py-2 border border-border/60 text-foreground text-sm font-medium rounded-full text-center hover:border-primary/50 hover:text-primary transition-all duration-200"
                 onClick={() => setMobileOpen(false)}
               >
